@@ -1,5 +1,5 @@
 window.LITERATURE_TRACKER_DATA = {
-  "generatedAt": "2026-11-23T09:27:51Z",
+  "generatedAt": "2026-11-30T10:14:20Z",
   "papers": [
     {
       "id": "spitzer-1996-auto-color-matching",
