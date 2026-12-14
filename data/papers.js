@@ -1,5 +1,5 @@
 window.LITERATURE_TRACKER_DATA = {
-  "generatedAt": "2026-12-07T10:13:24Z",
+  "generatedAt": "2026-12-14T16:03:37Z",
   "papers": [
     {
       "id": "spitzer-1996-auto-color-matching",
@@ -210,6 +210,11 @@ window.LITERATURE_TRACKER_DATA = {
     "existingCount": 11,
     "fetchedCount": 44,
     "mergedCount": 11,
-    "errors": []
+    "errors": [
+      "arxiv all:\"color matching\" AND all:\"automotive coatings\": HTTP Error 429: Too Many Requests",
+      "arxiv all:\"automotive coatings\" AND all:\"deep learning\": HTTP Error 429: Unknown Error",
+      "arxiv all:\"automotive paint\" AND all:\"deep learning\": HTTP Error 429: Unknown Error",
+      "arxiv all:\"color recipe\" AND all:\"machine learning\": HTTP Error 429: Unknown Error"
+    ]
   }
 };
